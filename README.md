@@ -1,0 +1,2 @@
+# InitFC
+Simulador de campeonatos
